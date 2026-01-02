@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="three-body.vcxproj" Id="e3617c5c-f404-404e-921f-6ace119158b1" />
+</Solution>
